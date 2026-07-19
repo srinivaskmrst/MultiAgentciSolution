@@ -1,8 +1,1 @@
-from fastapi import FastAPI
-
-app = FastAPI(title="FastAPI Template")
-
-
-@app.get("/health")
-def health() -> dict[str, str]:
-    return {"status": "ok"}
+from api.main import app

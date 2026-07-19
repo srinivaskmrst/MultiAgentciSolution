@@ -1,0 +1,5 @@
+﻿"""Domain errors."""
+class TravelPlannerError(Exception): """Base expected error."""
+class ConfigurationError(TravelPlannerError): """Missing configuration."""
+class ExternalServiceError(TravelPlannerError): """Provider request failure."""
+class MemoryStoreError(TravelPlannerError): """Memory persistence failure."""
